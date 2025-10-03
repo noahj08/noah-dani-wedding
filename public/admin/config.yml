@@ -1,0 +1,134 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "public/images/uploads"
+public_folder: "/images/uploads"
+
+publish_mode: editorial_workflow
+
+collections:
+  - name: "site"
+    label: "Site Content"
+    files:
+      - file: "content/site.json"
+        name: "site"
+        label: "Site"
+        fields:
+          - label: "Couple"
+            name: "couple"
+            widget: "object"
+            fields:
+              - { label: "Name A", name: "a", widget: "string" }
+              - { label: "Name B", name: "b", widget: "string" }
+          - { label: "City", name: "city", widget: "string" }
+
+          - label: "Event"
+            name: "event"
+            widget: "object"
+            fields:
+              - {label: "Date (YYYY-MM-DD)", name: "date", widget: "string"}
+              - {label: "Time Window", name: "timeWindow", widget: "string"}
+              - {label: "Venue Name", name: "venueName", widget: "string"}
+              - {label: "Venue Address", name: "venueAddress", widget: "string"}
+              - {label: "Map URL", name: "mapUrl", widget: "string"}
+              - {label: "Attire", name: "attire", widget: "string", required: false}
+              - {label: "Afterparty", name: "afterparty", widget: "boolean", default: true}
+
+          - { label: "RSVP URL (Partiful)", name: "rsvpUrl", widget: "string" }
+
+          - label: "Pages"
+            name: "pages"
+            widget: "object"
+            fields:
+              - label: "Schedule Page"
+                name: "schedule"
+                widget: "object"
+                fields: [{label: Enabled, name: enabled, widget: boolean, default: true}]
+              - label: "Gallery Page"
+                name: "gallery"
+                widget: "object"
+                fields: [{label: Enabled, name: enabled, widget: boolean, default: true}]
+              - label: "FAQ Page"
+                name: "faq"
+                widget: "object"
+                fields: [{label: Enabled, name: enabled, widget: boolean, default: true}]
+              - label: "Visit Page"
+                name: "visit"
+                widget: "object"
+                fields: [{label: Enabled, name: enabled, widget: boolean, default: true}]
+
+          - label: "Theme"
+            name: "theme"
+            widget: "object"
+            fields:
+              - label: "Default Colors"
+                name: "default"
+                widget: "object"
+                fields:
+                  - {label: "Name",   name: "name",   widget: "string"}
+                  - {label: "Brand",  name: "brand",  widget: "string"}
+                  - {label: "Accent", name: "accent", widget: "string"}
+                  - {label: "BG",     name: "bg",     widget: "string"}
+                  - {label: "Text",   name: "text",   widget: "string"}
+                  - {label: "Muted",  name: "muted",  widget: "string"}
+
+          - label: "Assets"
+            name: "assets"
+            widget: "object"
+            fields:
+              - {label: "Hero Image",   name: "hero",   widget: "image"}
+              - {label: "Couple Image", name: "couple", widget: "image"}
+              - {label: "Dog Image",    name: "dog",    widget: "image"}
+              - label: "Gallery"
+                name: "gallery"
+                widget: "list"
+                field: {label: "Image", name: "image", widget: "image"}
+
+          - label: "Content"
+            name: "content"
+            widget: "object"
+            fields:
+              - label: "Our Story"
+                name: "story"
+                widget: "object"
+                required: false
+                collapsed: true
+                fields:
+                  - {label: "Text",  name: "text",  widget: "text"}
+                  - {label: "Image", name: "image", widget: "image", required: false}
+              - label: "Visit"
+                name: "visit"
+                widget: "object"
+                fields:
+                  - {label: "Location Blurb", name: "locationBlurb", widget: "text"}
+                  - label: "Where to Stay"
+                    name: "whereToStay"
+                    widget: "list"
+                    fields:
+                      - {label: "Title", name: "title", widget: "string"}
+                      - {label: "Description", name: "desc", widget: "text"}
+                      - {label: "Link", name: "link", widget: "string", required: false}
+                      - {label: "Image", name: "image", widget: "image", required: false}
+                  - label: "Things To Do"
+                    name: "thingsToDo"
+                    widget: "list"
+                    fields:
+                      - {label: "Title", name: "title", widget: "string"}
+                      - {label: "Description", name: "desc", widget: "text"}
+                      - {label: "Link", name: "link", widget: "string", required: false}
+                      - {label: "Image", name: "image", widget: "image", required: false}
+              - label: "FAQs"
+                name: "faq"
+                widget: "list"
+                fields:
+                  - {label: "Question", name: "q", widget: "string"}
+                  - {label: "Answer",   name: "a", widget: "text"}
+              - label: "Schedule"
+                name: "schedule"
+                widget: "list"
+                fields:
+                  - {label: "Time",  name: "time",  widget: "string"}
+                  - {label: "Title", name: "title", widget: "string"}
+                  - {label: "Desc",  name: "desc",  widget: "string", required: false}
+                  - {label: "Location", name: "location", widget: "string", required: false}

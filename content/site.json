@@ -1,0 +1,128 @@
+{
+  "couple": {
+    "a": "Noah",
+    "b": "Dani"
+  },
+  "city": "San Francisco, CA",
+  "event": {
+    "date": "2026-09-26",
+    "timeWindow": "4:00\u201310:00 PM (afterparty to follow)",
+    "venueName": "Stern Grove",
+    "venueAddress": "19th Ave & Sloat Blvd, San Francisco, CA 94132",
+    "mapUrl": "https://maps.app.goo.gl/1a9A9p8JtB3vX7j48",
+    "attire": "Cocktail or garden party",
+    "afterparty": true
+  },
+  "rsvpUrl": "https://partiful.com/",
+  "pages": {
+    "schedule": {
+      "enabled": true
+    },
+    "gallery": {
+      "enabled": true
+    },
+    "faq": {
+      "enabled": true
+    },
+    "visit": {
+      "enabled": true
+    }
+  },
+  "theme": {
+    "default": {
+      "name": "Redwood + Sunset",
+      "brand": "#9a3324",
+      "accent": "#f97316",
+      "bg": "#ffffff",
+      "text": "#1f2937",
+      "muted": "#6b7280"
+    }
+  },
+  "assets": {
+    "hero": "/images/hero-sf.jpg",
+    "couple": "/images/couple.jpg",
+    "dog": "/images/dog.jpg",
+    "gallery": [
+      "/images/gallery/1.jpg",
+      "/images/gallery/2.jpg",
+      "/images/gallery/3.jpg"
+    ]
+  },
+  "content": {
+    "story": null,
+    "visit": {
+      "locationBlurb": "Ceremony & celebration at historic Stern Grove among redwoods and eucalyptus. Expect coastal-fog temps\u2014layers encouraged.",
+      "whereToStay": [
+        {
+          "title": "Outer Sunset / Parkside",
+          "desc": "Closest to Stern Grove; mellow residential vibe near Ocean Beach.",
+          "link": "https://airbnb.com"
+        },
+        {
+          "title": "Noe Valley / Castro",
+          "desc": "Warmer microclimate, good cafes and MUNI access."
+        },
+        {
+          "title": "Downtown / Union Square",
+          "desc": "Convenient transit; classic hotels.",
+          "link": "https://google.com/maps?q=union+square+hotels"
+        }
+      ],
+      "thingsToDo": [
+        {
+          "title": "Redwoods at Muir Woods",
+          "desc": "Reserve ahead on weekends; 45\u201360 min north."
+        },
+        {
+          "title": "Walk the Golden Gate Bridge",
+          "desc": "Sunset views; windy\u2014bring a layer."
+        },
+        {
+          "title": "Outer Sunset Eats",
+          "desc": "Trouble Coffee, Outerlands, Andytown."
+        }
+      ]
+    },
+    "faq": [
+      {
+        "q": "What should I wear?",
+        "a": "Cocktail or garden party attire. Heels may sink on lawn\u2014consider block heels or flats."
+      },
+      {
+        "q": "Is there parking at the venue?",
+        "a": "Limited\u2014ride share encouraged."
+      },
+      {
+        "q": "Can I bring kids?",
+        "a": "Please check with us first so we can plan accordingly."
+      }
+    ],
+    "schedule": [
+      {
+        "time": "4:00 PM",
+        "title": "Guest arrival & seating"
+      },
+      {
+        "time": "4:30 PM",
+        "title": "Ceremony"
+      },
+      {
+        "time": "5:00 PM",
+        "title": "Cocktail hour"
+      },
+      {
+        "time": "6:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Dancing"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Afterparty nearby",
+        "desc": "Details TBA"
+      }
+    ]
+  }
+}
